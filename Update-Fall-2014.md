@@ -8,4 +8,4 @@ While I'm not necessarily committed to any course of action, I've found some fun
 
 Since Bukkit seems to be in it's death throes, I will be doing future support right here from github using github issues. Assuming I get back into full swing of things, I will be working on migrating documentation from dev.bukkit over to github instead. Or perhaps solicit help from all of you to do that so I can focus my time on coding.
 
-As always, development versions can be found on andune.com/jenkins, so you can keep an eye out there for any new versions as I make them available.
+As always, development versions can be found on [andune.com/jenkins](http://andune.com/jenkins), so you can keep an eye out there for any new versions as I make them available.
