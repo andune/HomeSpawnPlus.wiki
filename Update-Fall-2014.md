@@ -6,6 +6,6 @@ Then at the end of October, an odd thing happened. Someone donated to say 'thank
 
 While I'm not necessarily committed to any course of action, I've found some fun in coding again and if there is enough interest from the user community to help me test HSP 2.0 and report bugs, I might be motivated to finish it off and get you a new version of HSP. 2.0 would run on both Bukkit and Sponge, when it's ready, as well as make it easy to deliver new feature requests.
 
-Since Bukkit seems to be in it's death throes, I will be doing future support right here from github using github issues. Assuming I get back into full swing of things, will be working on migrating documentation from dev.bukkit over to github instead. Or perhaps illicit help from all of you to do that so I can focus my time on coding.
+Since Bukkit seems to be in it's death throes, I will be doing future support right here from github using github issues. Assuming I get back into full swing of things, I will be working on migrating documentation from dev.bukkit over to github instead. Or perhaps solicit help from all of you to do that so I can focus my time on coding.
 
 As always, development versions can be found on andune.com/jenkins, so you can keep an eye out there for any new versions as I make them available.
