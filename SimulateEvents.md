@@ -1,7 +1,7 @@
 # Testing strategies
 HSP has long had the ability to test your strategies by setting **core.verboseStrategyLogging = true** in your config file. One downside is that as an admin, you either have to get your players to help you test strategies since the results can very based on permissions which are often different for different players, or you need to create a test account and change permissions on your test account to run through all the scenarios.
 
-While nothing beats that actual testing since you can experience the actual results in-game, HSP 2.0 now offers a quick way to simulate events so that you can easily make changes to your events and verify they are working as you expect.
+While nothing beats the real test since you can experience the actual results in-game, HSP 2.0 now offers a quick way to simulate events so that you can easily make changes to your events and verify they are working as you expect.
 
 ## An Example
 
