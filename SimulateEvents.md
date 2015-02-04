@@ -49,7 +49,7 @@ There are a few things of note here:
 
 1. I have **core.verboseStrategyLogging** enabled so you're seeing the VerboseLogging messages right on the console as the events are being simulated.
 2. I'm using the new HSP **message** strategy and you'll notice messages sent to the DummyPlayer actually go through to the person that created it (in this case, the Console). Eventually I will have the verboseStrategy message sent directly to DummyPlayer objects so that if you run this in-game, you can see those messages as a "proxyMsg" sent directly to you without having to check the console.
-3. Notice I manipulated the isNewPlayer boolean on the player so that I could test newPlayer functionality. Note that HSP automatically detects new players and calls the separate "onNewPlayer" event if you have it defined, so you'll want to simulate that event instead if you do (just running onJoin as I did here doesn't do that).
+3. Notice I manipulated the isNewPlayer boolean on the player so that I could test newPlayer functionality. Note that HSP automatically detects new players and calls the separate "onNewPlayer" event if you have it defined, so you'll want to simulate that event instead if you use it (just running onJoin as I did here doesn't do that).
 
 ## Another example, using Permissions
 
